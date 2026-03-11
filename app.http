@@ -1,0 +1,89 @@
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+    "name": "John Doe",
+    "email": "john2025@gmail.com",
+     "password": "john2025",
+     "role": "admin"
+}
+###
+
+POST http://localhost:5000/api/auth/login 
+Content-Type: application/json
+
+{
+    "email": "john2025@gmail.com",
+     "password": "john2025"
+}
+###
+
+POST http://localhost:5000/api/doctor
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzY3MTc0OTI1LCJleHAiOjE3NjcyNjEzMjV9.fbsxbaE9LgsdDolLUkNBmYXrRy2c6f0UKxV3yW3Tjcc
+
+{
+    "specialization": "Dentist",
+    "experience": 3, 
+    "fee": 500,
+    "availability": "Yes",
+    "name": "James Brown",
+    "email": "jamesB@gmail.com"
+}
+###
+
+GET http://localhost:5000/api/doctor
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzY3MTc0OTI1LCJleHAiOjE3NjcyNjEzMjV9.fbsxbaE9LgsdDolLUkNBmYXrRy2c6f0UKxV3yW3Tjcc
+###
+
+GET http://localhost:5000/api/doctor/1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzY3MDczMzgzLCJleHAiOjE3NjcxNTk3ODN9.t3Pnf6iuEbgOFrDfD_iIYSlajsDkxFnCS4sjvQF-sKQ
+###
+
+DELETE  http://localhost:5000/api/doctor/1
+Authorization: Bearer 
+###
+
+POST http://localhost:5000/api/patient 
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzY3MTgzOTY3LCJleHAiOjE3NjcyNzAzNjd9.lqlxm1me-F40mkd1paDQQAbcAwDxM59NQO3-3NEOyJA
+
+{
+    "name": "Adam Smith",
+     "age": 24,
+     "gender": "Male",
+     "blood_group": "A+",
+     "phone": 861185570,
+     "address": "New York City, USA"
+}
+###
+
+GET http://localhost:5000/api/patient
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzY3MTgzOTY3LCJleHAiOjE3NjcyNzAzNjd9.lqlxm1me-F40mkd1paDQQAbcAwDxM59NQO3-3NEOyJA
+###
+
+GET http://localhost:5000/api/patient/1 
+Authorization: Bearer 
+###
+
+
+POST http://localhost:5000/api/appointment
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzY3MTgzOTY3LCJleHAiOjE3NjcyNzAzNjd9.lqlxm1me-F40mkd1paDQQAbcAwDxM59NQO3-3NEOyJA
+
+{
+    "patient_id": 2,
+     "doctor_id": 10,
+     "appointment_date":"2026-01-01T10:30:00",
+     "status": "scheduled"
+}
+###
+
+GET http://localhost:5000/api/appointment
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzcyMDA1MzI4LCJleHAiOjE3NzIwOTE3Mjh9.dzBvGZ7Pq6zepPgk4JsBlD6aH0rR2Mfm1_k6DykwQqA
+###
+
+
+GET http://localhost:5000/api/dashboard
+Authorization: Bearer 
+###

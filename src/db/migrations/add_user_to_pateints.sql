@@ -1,0 +1,2 @@
+ALTER TABLE patients
+ADD COLUMN IF NOT EXISTS user_id INTEGER ;
